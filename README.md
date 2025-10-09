@@ -1,6 +1,6 @@
 # Pacman Game
 
-This is a simple Pacman game implemented in Python using the Pygame library.
+This is a simple Pacman game implemented in Python using the Pygame library
 
 ## Features
 
